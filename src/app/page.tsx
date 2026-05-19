@@ -6,7 +6,7 @@ import ContactText from '@/components/sections/contact/ContactText';
 import FaqSplitText from '@/components/sections/faq/FaqSplitText';
 import FeatureCardNine from '@/components/sections/feature/FeatureCardNine';
 import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
-import HeroSplitKpi from '@/components/sections/hero/HeroSplitKpi';
+import HeroOverlayTestimonial from '@/components/sections/hero/HeroOverlayTestimonial';
 import MetricCardFourteen from '@/components/sections/metrics/MetricCardFourteen';
 import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
 import PricingCardOne from '@/components/sections/pricing/PricingCardOne';
@@ -46,52 +46,22 @@ export default function LandingPage() {
   </div>
 
   <div id="hero" data-section="hero">
-      <HeroSplitKpi
-      background={{
-        variant: "gradient-bars"}}
+      <HeroOverlayTestimonial
       title="AI Strategy That Drives Real Business Results"
       description="V9 transforms how enterprises leverage artificial intelligence. From strategy to implementation, we guide you through every step of AI adoption with proven frameworks and expert execution."
-      kpis={[
+      testimonials={[
         {
-          value: "40%",          label: "Efficiency Gain"},
+          name: "Sarah Johnson",          handle: "@COO_GlobalTech",          testimonial: "V9 completely transformed our AI adoption strategy, delivering immediate operational value.",          rating: 5
+        },
         {
-          value: "3x",          label: "ROI Accelerated"},
-        {
-          value: "100+",          label: "Deployments"},
+          name: "Michael Chen",          handle: "@CTO_InnovateBank",          testimonial: "Expert execution from start to finish. A game-changer for our enterprise.",          rating: 5
+        }
       ]}
-      enableKpiAnimation={true}
       buttons={[
         {
           text: "Schedule Your AI Audit",          href: "#contact"},
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=eoge04"
-      mediaAnimation="slide-up"
-      imageAlt="modern office tech AI consultancy"
-      avatars={[
-        {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=eoge04",          alt: "Client representative 1"},
-        {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=eoge04",          alt: "Client representative 2"},
-        {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=eoge04",          alt: "Client representative 3"},
-        {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=eoge04",          alt: "Client representative 4"},
-        {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=eoge04",          alt: "Client representative 5"},
-      ]}
-      avatarText="Trusted by 500+ leaders"
-      marqueeItems={[
-        {
-          type: "text",          text: "Fortune 500 Partners"},
-        {
-          type: "text",          text: "Global Compliance"},
-        {
-          type: "text",          text: "Scalable AI Architecture"},
-        {
-          type: "text",          text: "Rapid Deployment"},
-        {
-          type: "text",          text: "Predictive Analytics"},
-      ]}
     />
   </div>
 
