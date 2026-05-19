@@ -81,7 +81,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=eoge04"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=eoge04&_wi=1"
       mediaAnimation="slide-up"
       imageAlt="modern office tech AI consultancy"
       avatars={[
@@ -140,7 +140,7 @@ export default function LandingPage() {
       description="We specialize in bridging the gap between cutting-edge AI potential and enterprise-grade operational reality. V9 is built to mitigate risk and maximize output."
       subdescription="No hype, just results. We focus on scalable, secure, and measurable AI integration."
       icon={Shield}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=jl0gas"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=jl0gas&_wi=1"
       mediaAnimation="blur-reveal"
       imageAlt="abstract AI data network visualization"
     />
@@ -163,7 +163,7 @@ export default function LandingPage() {
             imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=nyaq0j",
             imageAlt: "minimalist AI software dashboard interface",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=eoge04",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=eoge04&_wi=2",
           imageAlt: "minimalist AI software dashboard interface",
         },
         {
@@ -177,7 +177,7 @@ export default function LandingPage() {
             imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=sw8py6",
             imageAlt: "strategic roadmap digital tablet interface",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=jl0gas",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=jl0gas&_wi=2",
           imageAlt: "minimalist AI software dashboard interface",
         },
         {
@@ -191,7 +191,7 @@ export default function LandingPage() {
             imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=3ubmvn",
             imageAlt: "business team training technology software",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=4qbn56",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=4qbn56&_wi=1",
           imageAlt: "minimalist AI software dashboard interface",
         },
       ]}
@@ -240,7 +240,7 @@ export default function LandingPage() {
           role: "COO",
           company: "Global Tech",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=4qbn56",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=4qbn56&_wi=2",
         },
         {
           id: "2",
